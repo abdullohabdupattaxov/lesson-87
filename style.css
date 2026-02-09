@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+}
+
+.ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+
+.btn {
+  width: 168px;
+  height: 64px;
+  border-radius: 50px;
+  background-color: #1C1415;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.container {
+  position: relative;
+}
+
+.text {
+  margin-top: 220px;
+  margin-left: 155px;
+  max-width: 600px;
+  color: white;
+}
+
+.price {
+  margin-top: 20px;
+}
+
+/* FRAME */
+.frame {
+  position: absolute;
+  right: 120px;
+  top: 90px;
+
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* soat */
+.frame img {
+  width: 320px;
+}
+
+/* tugmalar */
+.nav-btn {
+  background: none;
+  border: none;
+  font-size: 40px;
+  cursor: pointer;
+  color: black;
+}
